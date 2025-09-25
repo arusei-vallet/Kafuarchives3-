@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689029895636",
+    "project_id": "kafu-archives-8497f",
+    "storage_bucket": "kafu-archives-8497f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689029895636:android:962de7a6e5c9c5daa23241",
+        "android_client_info": {
+          "package_name": "com.example.kafuarchives"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbB4Y2BQQuBF4Im1qG_5fO-2zD-vk5JiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

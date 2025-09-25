@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="profile_image" type="id" />
+    <item name="btn_change_profile_pic" type="id" />
+    <item name="et_email" type="id" />
+    <item name="btn_change_email" type="id" />
+    <item name="toolbar" type="id" />
+</resources>
